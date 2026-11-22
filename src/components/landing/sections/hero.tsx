@@ -23,7 +23,7 @@ export function Hero() {
           Instagram, and Marketplace.
         </p>
         <div className="my-[18px] flex gap-3.5 max-mobile:flex-col max-mobile:items-stretch [&>a]:max-mobile:w-full">
-          <Button href="https://app.safegot.com">Try Safegot</Button>
+          <Button betaAccess>Try Safegot</Button>
           <Button href="#how-it-works" secondary>
             See how it works
           </Button>

@@ -1,10 +1,10 @@
 import { Logo } from "../primitives/logo";
+import { BetaAccessTrigger } from "../primitives/beta-access-trigger";
 
 const productLinks = [
   ["How it works", "#how-it-works"],
   ["Why Safegot", "#advantage"],
   ["FAQs", "#faqs"],
-  ["Try Safegot", "https://app.safegot.com"],
 ] as const;
 
 const legalLinks = [
@@ -35,6 +35,11 @@ function LinkGroup({
           {label}
         </a>
       ))}
+      {title === "Product" && (
+        <BetaAccessTrigger className="px-1 py-1 text-left font-inter text-[16px] leading-[21px] font-medium text-[var(--footer-muted)] hover:text-[var(--green)]">
+          Try Safegot
+        </BetaAccessTrigger>
+      )}
     </nav>
   );
 }

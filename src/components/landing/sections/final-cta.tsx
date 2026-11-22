@@ -11,7 +11,7 @@ export function FinalCta() {
         <p className="flex h-[39px] max-w-[640px] items-center pb-3 text-center font-inter text-[20px] leading-[26px] font-normal text-[var(--panel-muted)] max-tablet:h-auto max-tablet:text-[18px] max-tablet:leading-6 max-mobile:text-base max-mobile:leading-5">
           Create an account, protect a payment, and get started from your browser.
         </p>
-        <Button href="https://app.safegot.com">Try Safegot</Button>
+        <Button betaAccess>Try Safegot</Button>
       </DecoratedCard>
     </section>
   );

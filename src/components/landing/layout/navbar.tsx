@@ -23,7 +23,7 @@ export function Navbar() {
         </nav>
         <div className="flex items-center gap-3.5 max-tablet:hidden">
           <ThemeToggle />
-          <Button href="https://app.safegot.com">Try Safegot</Button>
+          <Button betaAccess>Try Safegot</Button>
         </div>
         <MobileNav />
       </div>

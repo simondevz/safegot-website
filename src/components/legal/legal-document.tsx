@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "../landing/primitives/logo";
 import { ThemeToggle } from "../landing/primitives/theme-toggle";
+import { BetaAccessTrigger } from "../landing/primitives/beta-access-trigger";
 
 export type LegalSection = {
   title: string;
@@ -22,12 +23,11 @@ export function LegalDocument({ title, lastUpdated, intro, sections }: LegalDocu
           <Logo />
           <div className="flex items-center gap-3">
             <ThemeToggle />
-            <a
+            <BetaAccessTrigger
               className="rounded-xl bg-[var(--green)] px-5 py-3 text-sm font-bold text-[var(--green-ink)] shadow-[0_10px_26px_var(--panel-glow)] transition hover:bg-[var(--green-strong)]"
-              href="https://app.safegot.com"
             >
               Try Safegot
-            </a>
+            </BetaAccessTrigger>
           </div>
         </div>
       </header>

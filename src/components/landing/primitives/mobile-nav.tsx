@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { BetaAccessTrigger } from "./beta-access-trigger";
 import { ThemeToggle } from "./theme-toggle";
 
 const links = [
@@ -39,13 +40,11 @@ export function MobileNav() {
           ))}
           <div className="flex items-center justify-between gap-2.5 border-t border-[var(--border)] pt-3">
             <ThemeToggle />
-            <a
+            <BetaAccessTrigger
               className="inline-flex min-h-[42px] items-center justify-center gap-3.5 rounded-xl bg-[var(--green)] px-[13px] py-2.5 text-xs font-bold text-[var(--green-ink)] shadow-[0_10px_26px_var(--panel-glow)]"
-              href="https://app.safegot.com"
-              onClick={() => setOpen(false)}
             >
               Try Safegot
-            </a>
+            </BetaAccessTrigger>
           </div>
         </div>
       )}

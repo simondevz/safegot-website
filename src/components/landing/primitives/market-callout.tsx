@@ -10,7 +10,7 @@ export function MarketCallout() {
         Safegot bridges the gap between payment and delivery. Start your next transaction with a
         clearer, safer process.
       </p>
-      <Button href="https://app.safegot.com">Try Safegot</Button>
+      <Button betaAccess>Try Safegot</Button>
     </div>
   );
 }
