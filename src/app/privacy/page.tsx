@@ -34,7 +34,7 @@ const sections: LegalSection[] = [
     paragraphs: [
       "We do not sell your personal data. We share necessary information strictly with authorized third-party service providers to deliver our core services:",
       "Dojah: We share your Identity Data with Dojah for KYC (Know Your Customer) identity verification and compliance screening.",
-      "Monnify: We share your Financial and Identity Data with Monnify to process payments and execute automated bank payouts.",
+      "Anchor: We share the Financial and Identity Data needed with Anchor to process payments and execute bank payouts.",
       "Terminal Africa: We share your Contact Data (name, delivery address, phone number) with Terminal Africa to generate logistics quotes and facilitate order dispatch and delivery tracking.",
       "Termii: We share your phone number with Termii to deliver essential SMS notifications, including one-time passwords (OTPs) and delivery validation codes.",
     ],
@@ -85,7 +85,7 @@ export default function PrivacyPage() {
   return (
     <LegalDocument
       title="Privacy Policy"
-      lastUpdated="9th October, 2026"
+      lastUpdated="24th December, 2026"
       intro={
         'SAFEGOT LIMITED ("Safegot," "we," "us," or "our") is committed to protecting your personal data in accordance with the Nigeria Data Protection Act (NDPA) 2023. This Privacy Policy explains how we collect, process, share, and protect your information when you use our checkout, payment confirmation, delivery verification, and e-commerce platform.'
       }

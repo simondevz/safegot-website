@@ -34,7 +34,7 @@ const sections: LegalSection[] = [
     paragraphs: [
       "Transactions processed through Safegot follow these payment and delivery steps:",
       "Payment Initiation: The Seller generates a custom payment link and shares it with the Buyer.",
-      "Payment Confirmation: The Buyer pays through the checkout link. Safegot verifies payment with the payment provider before marking the order as paid. The Seller cannot withdraw the order payment while the order is awaiting delivery checks.",
+      "Payment Confirmation: The Buyer pays through the checkout link. Safegot uses Anchor to process payments and verifies payment before marking the order as paid. The Seller cannot withdraw the order payment while the order is awaiting delivery checks.",
       "Dispatch: The Seller checks payment confirmation in Safegot before dispatching the order.",
       "Delivery and Verification: Upon arrival, the Buyer inspects the package. Confirmation works in two ways, depending on the delivery method:",
       "Local riders: If the order is correct and satisfactory, the buyer gives their unique, single-use validation code to the rider or enters it into the Safegot portal.",
@@ -141,7 +141,7 @@ export default function TermsPage() {
   return (
     <LegalDocument
       title="Terms and Conditions"
-      lastUpdated="9th October, 2026"
+      lastUpdated="24th December, 2026"
       intro={
         'Welcome to Safegot. These Terms and Conditions ("Terms") govern your access to and use of the Safegot website (www.safegot.com), our mobile applications, software APIs, and any related services (collectively, the "Platform"). The Platform is owned and operated by SAFEGOT LIMITED ("Safegot," "we," "us," or "our"), a private company limited by shares registered under the Companies and Allied Matters Act, 2020 of the Federal Republic of Nigeria (RC Number: 9769439). Our registered office is located at No. 24, Bamidele Avi Street, Egbeda, Lagos State, Nigeria. By creating an account, generating a payment link, or otherwise using the Safegot platform, you agree to be bound by these Terms. If you do not agree to these Terms, you may not use our services.'
       }
